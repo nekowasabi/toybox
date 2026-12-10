@@ -1,7 +1,0 @@
-[package]
-name = "fizzbuzz"
-version = "0.1.0"
-edition = "2021"
-description = "CLI that prints the FizzBuzz sequence for a range of numbers"
-
-[dependencies]
